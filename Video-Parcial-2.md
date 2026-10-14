@@ -1,2 +1,3 @@
-"## Video":
-https://github.com/BryanL22/Parcial2/releases/download/Parcial2Video/Parcial_Software.mp4
+Video del parcial subido a Youtube debido a que Github no deja subir el archivo por el tamaño
+
+Link: https://youtu.be/uAv7noqNza4
